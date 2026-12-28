@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Always-on-top window button",
+    "description": "Adds a pin button beside the native minimize button in the DeepSeek Harness Windows titlebar to toggle whether the window stays above other windows.",
+    "detail": "docs/DETAIL.md"
+  }
+}

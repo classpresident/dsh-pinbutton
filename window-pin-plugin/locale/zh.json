@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "窗口置顶按钮",
+    "description": "在 DeepSeek Harness 的 Windows 标题栏右侧、原生最小化按钮旁添加一个置顶开关，一键切换窗口是否始终显示在最前面。",
+    "detail": "docs/DETAIL.md"
+  }
+}
